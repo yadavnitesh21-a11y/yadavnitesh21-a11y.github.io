@@ -56,11 +56,11 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-3">
-          <span className="hidden sm:inline-flex">
+          {links.cv && <span className="hidden sm:inline-flex">
             <MagneticButton href={links.cv} className="btn-gold !px-4 !py-2" download>
               <DownloadIcon width={16} height={16} /> Download CV
             </MagneticButton>
-          </span>
+          </span>}
           {/* Hamburger (below xl) */}
           <button
             type="button"
@@ -101,9 +101,9 @@ export default function Navbar() {
                 </li>
               ))}
             </ul>
-            <a href={links.cv} download className="btn-gold mt-4 w-full">
+            {links.cv && <a href={links.cv} download className="btn-gold mt-4 w-full">
               <DownloadIcon width={16} height={16} /> Download CV
-            </a>
+            </a>}
           </motion.div>
         )}
       </AnimatePresence>

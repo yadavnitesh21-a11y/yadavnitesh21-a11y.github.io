@@ -22,7 +22,7 @@ export const links = {
   physicsPath: 'https://www.youtube.com/@PhysicsPathEdu',
   struggleToons: 'https://www.youtube.com/@StruggleToonsOfficial',
   reddit: 'https://www.reddit.com/user/StruggleToons',
-  cv: '/cv.pdf', // placeholder: drop the real file at public/cv.pdf
+  cv: null, // set to '/cv.pdf' once the real file is in public/cv.pdf; the button stays hidden until then
 }
 
 export const socials = [
