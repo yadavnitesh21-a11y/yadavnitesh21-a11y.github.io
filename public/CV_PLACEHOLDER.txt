@@ -1,2 +1,0 @@
-Place the real CV here as public/cv.pdf. The "Download CV" button links to /cv.pdf.
-This file is only a reminder and can be deleted once cv.pdf is added.
