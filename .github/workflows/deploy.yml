@@ -23,7 +23,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_SITE_URL: https://niteshkumar-yadav.github.io
+          VITE_SITE_URL: https://yadavnitesh21-a11y.github.io
       # SPA fallback: GitHub Pages serves 404.html for unknown paths, so deep links still load the app
       - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
