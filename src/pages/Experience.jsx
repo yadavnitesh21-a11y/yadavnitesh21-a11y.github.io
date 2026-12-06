@@ -15,7 +15,7 @@ function TimelineItem({ title, org, period, points, i }) {
       <div className="glass glass-hover p-6 sm:p-8">
         <p className="eyebrow">{period}</p>
         <h3 className="mt-2 text-2xl font-semibold text-ivory sm:text-3xl">{title}</h3>
-        <p className="mt-1 text-ivory/70">{org}</p>
+        <p className="mt-1 text-ivory/85">{org}</p>
         {points && (
           <ul className="mt-4 space-y-2">
             {points.map((p) => (
@@ -43,7 +43,7 @@ export default function Experience() {
   return (
     <PageTransition className="page-wrap">
       <Seo path="/experience" title="Experience" description="Teaching experience at MIT ADT University and MANET, Pune, and education from B.Sc. Physics to Ph.D. research." />
-      <SectionHeading eyebrow="Experience" title="Eleven years in the physics classroom" lead="Teaching Engineering Physics and Nautical Physics since July 2015." />
+      <SectionHeading eyebrow="Experience" title="11+ years in the physics classroom" lead="Teaching Engineering Physics and Nautical Physics since July 2015." />
 
       <h2 className="mb-8 text-3xl font-semibold">Teaching</h2>
       <Timeline items={experience.map((e) => ({ title: e.role, org: e.org, period: e.period, points: e.points }))} />

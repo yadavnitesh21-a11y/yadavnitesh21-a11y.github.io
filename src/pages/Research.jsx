@@ -46,11 +46,11 @@ export default function Research() {
             >
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full border border-gold/50 bg-gold/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-gold-light">{TYPE_LABEL[r.type]}</span>
-                {r.note && <span className="rounded-full border border-white/15 px-3 py-1 text-xs text-ivory/75">{r.note}</span>}
+                {r.note && <span className="rounded-full border border-white/15 px-3 py-1 text-xs text-ivory/85">{r.note}</span>}
               </div>
               <h2 className="mt-4 text-2xl font-semibold leading-snug text-ivory">{r.title}</h2>
-              <p className="mt-3 text-ivory/75">{r.venue}</p>
-              {r.meta && <p className="mt-1 text-sm text-ivory/55">{r.meta}</p>}
+              <p className="mt-3 text-ivory/85">{r.venue}</p>
+              {r.meta && <p className="mt-1 text-sm text-ivory/75">{r.meta}</p>}
               {r.link && (
                 <a href={r.link.href} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gold hover:text-gold-light">
                   {r.link.label} <ArrowIcon width={16} height={16} />

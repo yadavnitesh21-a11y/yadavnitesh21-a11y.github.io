@@ -3,14 +3,13 @@ import { motion, useReducedMotion } from 'framer-motion'
 import PageTransition from '../components/ui/PageTransition.jsx'
 import Seo from '../components/ui/Seo.jsx'
 import Reveal from '../components/ui/Reveal.jsx'
-import Typewriter from '../components/ui/Typewriter.jsx'
 import Counter from '../components/ui/Counter.jsx'
 import Portrait from '../components/ui/Portrait.jsx'
 import MagneticButton from '../components/ui/MagneticButton.jsx'
 import { ArrowIcon } from '../components/ui/Icons.jsx'
 import { person, counters, teasers } from '../data/site.js'
 
-/** Home: hero with portrait, typewriter roles, counters and teaser cards. */
+/** Home: hero with portrait, static roles, counters and teaser cards. */
 export default function Home() {
   const reduce = useReducedMotion()
   return (
@@ -36,9 +35,9 @@ export default function Home() {
             Prof. <span className="text-gold-grad">Niteshkumar</span> Yadav
           </motion.h1>
           <p className="mt-6 min-h-[2.5em] font-display text-2xl italic text-gold-light sm:text-3xl">
-            <Typewriter words={person.roles} />
+            {person.roles.join(' · ')}
           </p>
-          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-ivory/75 lg:mx-0">{person.intro}</p>
+          <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-ivory/85 lg:mx-0">{person.intro}</p>
           <div className="mt-10 flex flex-wrap justify-center gap-4 lg:justify-start">
             <MagneticButton to="/research">Explore research <ArrowIcon width={16} height={16} /></MagneticButton>
             <MagneticButton to="/contact" className="btn-ghost">Get in touch</MagneticButton>
@@ -63,7 +62,7 @@ export default function Home() {
                 <Counter value={c.value} suffix={c.suffix} />
               </p>
               <p className="mt-2 text-sm font-semibold uppercase tracking-wider text-ivory">{c.label}</p>
-              <p className="mt-2 text-xs leading-relaxed text-ivory/60">{c.caption}</p>
+              <p className="mt-2 text-xs leading-relaxed text-ivory/80">{c.caption}</p>
             </Reveal>
           ))}
         </div>
@@ -80,9 +79,9 @@ export default function Home() {
             <Reveal key={t.to} delay={(i % 4) * 0.06}>
               <Link to={t.to} className="glass glass-hover group flex h-full flex-col p-6 hover:-translate-y-1">
                 <h3 className="text-2xl font-semibold text-ivory">{t.title}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-ivory/65">{t.text}</p>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-ivory/80">{t.text}</p>
                 <span className="mt-5 inline-flex items-center gap-2 text-sm text-gold transition group-hover:gap-3">
-                  Open <ArrowIcon width={16} height={16} />
+                  {t.cta} <ArrowIcon width={16} height={16} />
                 </span>
               </Link>
             </Reveal>

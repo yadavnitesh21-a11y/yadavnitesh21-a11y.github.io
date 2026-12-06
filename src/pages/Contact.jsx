@@ -12,7 +12,7 @@ import { person } from '../data/site.js'
 // visitor's mail app instead (mailto fallback).
 const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID
 
-const field = 'w-full rounded-xl border border-gold/25 bg-night/60 px-4 py-3 text-ivory placeholder:text-ivory/35 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold'
+const field = 'w-full rounded-xl border border-gold/25 bg-night/60 px-4 py-3 text-ivory placeholder:text-ivory/60 focus:border-gold focus:outline-none focus:ring-1 focus:ring-gold'
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', message: '' })

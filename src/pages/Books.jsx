@@ -45,7 +45,7 @@ function Cover({ book }) {
       <div className="absolute inset-x-6 bottom-8 text-center">
         <p className="font-display text-[clamp(1.3rem,3vw,1.9rem)] font-semibold leading-tight text-gold-grad">{book.title}</p>
         <div className="gold-rule mx-auto my-3 w-16" />
-        <p className="text-[0.7rem] uppercase tracking-[0.2em] text-ivory/70">{book.coverAuthors}</p>
+        <p className="text-[0.7rem] uppercase tracking-[0.2em] text-ivory/85">{book.coverAuthors}</p>
       </div>
     </div>
   )
@@ -91,8 +91,8 @@ export default function Books() {
             <div className="mt-8 text-center">
               <h2 className="text-3xl font-semibold text-ivory">{b.title}</h2>
               {b.subtitle && <p className="mt-1 font-display text-lg italic text-gold-light">{b.subtitle}</p>}
-              <p className="mt-3 text-sm text-ivory/70">{b.authors}</p>
-              <p className="mt-1 text-sm text-ivory/55">{b.format}, {b.date}</p>
+              <p className="mt-3 text-sm text-ivory/85">{b.authors}</p>
+              <p className="mt-1 text-sm text-ivory/75">{b.format}, {b.date}</p>
               <div className="mt-6 flex justify-center">
                 <MagneticButton href={b.href} aria-label={`Buy ${b.title} on Amazon`}>View on Amazon</MagneticButton>
               </div>

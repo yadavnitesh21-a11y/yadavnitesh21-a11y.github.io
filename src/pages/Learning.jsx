@@ -23,7 +23,7 @@ function YearGroup({ year, items, open, onToggle }) {
       <h2>
         <button type="button" onClick={onToggle} aria-expanded={open} aria-controls={id} className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left sm:px-8">
           <span className="font-display text-3xl font-semibold text-gold-grad">{year}</span>
-          <span className="flex items-center gap-3 text-sm text-ivory/60">
+          <span className="flex items-center gap-3 text-sm text-ivory/80">
             {items.length} {items.length === 1 ? 'item' : 'items'}
             <ChevronIcon className={`text-gold transition-transform ${open ? 'rotate-180' : ''}`} />
           </span>
@@ -37,11 +37,11 @@ function YearGroup({ year, items, open, onToggle }) {
                 <li key={it.title} className="flex flex-col gap-1 rounded-xl border border-white/5 bg-white/[0.02] p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-6">
                   <div>
                     <p className="font-semibold text-ivory">{it.title}</p>
-                    <p className="text-sm text-ivory/65">{it.by}</p>
+                    <p className="text-sm text-ivory/80">{it.by}</p>
                   </div>
                   <div className="flex shrink-0 flex-col items-start gap-1 sm:items-end">
                     <span className="rounded-full border border-gold/40 px-2.5 py-0.5 text-[0.7rem] uppercase tracking-wider text-gold">{CAT_LABEL[it.cat]}</span>
-                    <span className="text-sm text-ivory/55">{it.when}</span>
+                    <span className="text-sm text-ivory/75">{it.when}</span>
                   </div>
                 </li>
               ))}

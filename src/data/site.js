@@ -54,14 +54,14 @@ export const counters = [
 ]
 
 export const teasers = [
-  { to: '/about', title: 'About', text: 'Teaching philosophy, languages, hobbies and skills.' },
-  { to: '/experience', title: 'Experience', text: 'Eleven years of teaching at MIT ADT University and MANET.' },
-  { to: '/research', title: 'Research', text: 'Journal papers, book chapters and conference work.' },
-  { to: '/books', title: 'Books', text: 'A mystery novel and a practical guide to AI for teachers.' },
-  { to: '/recognition', title: 'Recognition', text: 'Copyrights, a design application, memberships and roles.' },
-  { to: '/learning', title: 'Learning', text: 'NPTEL courses, FDPs, conferences and seminars.' },
-  { to: '/creator', title: 'Creator', text: 'PhysicsPath and Struggle Toons on YouTube.' },
-  { to: '/contact', title: 'Contact', text: 'Write to me about teaching, research or collaboration.' },
+  { to: '/about', title: 'About', text: 'Teaching philosophy, languages, hobbies and skills.', cta: 'Read about me' },
+  { to: '/experience', title: 'Experience', text: '11+ years of teaching at MIT ADT University and MANET.', cta: 'See experience' },
+  { to: '/research', title: 'Research', text: 'Journal papers, book chapters and conference work.', cta: 'View research' },
+  { to: '/books', title: 'Books', text: 'A mystery novel and a practical guide to AI for teachers.', cta: 'See the books' },
+  { to: '/recognition', title: 'Recognition', text: 'Copyrights, a design application, memberships and roles.', cta: 'View recognition' },
+  { to: '/learning', title: 'Learning', text: 'NPTEL courses, FDPs, conferences and seminars.', cta: 'See courses and FDPs' },
+  { to: '/creator', title: 'Creator', text: 'PhysicsPath and Struggle Toons on YouTube.', cta: 'Watch the channels' },
+  { to: '/contact', title: 'Contact', text: 'Write to me about teaching, research or collaboration.', cta: 'Get in touch' },
 ]
 
 export const about = {

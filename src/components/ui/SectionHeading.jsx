@@ -7,7 +7,7 @@ export default function SectionHeading({ eyebrow, title, lead, as: Tag = 'h1' })
       {eyebrow && <p className="eyebrow mb-4">{eyebrow}</p>}
       <Tag className="text-4xl font-semibold leading-tight text-ivory sm:text-6xl">{title}</Tag>
       <div className="gold-rule mt-6 w-40" aria-hidden="true" />
-      {lead && <p className="mt-6 text-lg leading-relaxed text-ivory/75">{lead}</p>}
+      {lead && <p className="mt-6 text-lg leading-relaxed text-ivory/85">{lead}</p>}
     </Reveal>
   )
 }

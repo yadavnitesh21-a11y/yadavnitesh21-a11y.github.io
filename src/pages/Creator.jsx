@@ -58,9 +58,9 @@ export default function Creator() {
                 <h2 className="text-4xl font-semibold text-ivory">{c.name}</h2>
                 <p className="text-sm text-gold">{c.handle}</p>
               </div>
-              <span className="rounded-full border hairline px-3 py-1 text-xs text-ivory/70">{c.since}</span>
+              <span className="rounded-full border hairline px-3 py-1 text-xs text-ivory/85">{c.since}</span>
             </div>
-            <p className="mt-4 text-lg text-ivory/75">{c.blurb}</p>
+            <p className="mt-4 text-lg text-ivory/85">{c.blurb}</p>
             <div className="mt-6 flex flex-wrap gap-3">
               <MagneticButton href={c.subscribe}><YouTubeIcon width={18} height={18} /> Subscribe</MagneticButton>
               <MagneticButton href={c.href} className="btn-ghost">Visit channel</MagneticButton>

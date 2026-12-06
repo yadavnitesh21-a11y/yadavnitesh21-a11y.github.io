@@ -25,7 +25,10 @@ jobs:
         env:
           VITE_SITE_URL: https://yadavnitesh21-a11y.github.io
       # SPA fallback: GitHub Pages serves 404.html for unknown paths, so deep links still load the app
-      - run: cp dist/index.html dist/404.html
+      - run: |
+          cp dist/index.html dist/404.html
+          # each route gets its own index.html so deep links answer 200 for Google
+          for r in about experience research books recognition learning creator contact; do mkdir -p dist/$r && cp dist/index.html dist/$r/index.html; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

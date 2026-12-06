@@ -27,7 +27,7 @@ export default function Recognition() {
               </span>
             </div>
             <h2 className="mt-4 text-2xl font-semibold leading-snug text-ivory">{r.title}</h2>
-            <p className="mt-3 leading-relaxed text-ivory/70">{r.detail}</p>
+            <p className="mt-3 leading-relaxed text-ivory/85">{r.detail}</p>
           </Reveal>
         ))}
       </ul>

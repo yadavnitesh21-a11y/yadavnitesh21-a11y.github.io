@@ -47,7 +47,7 @@ export default function Navbar() {
                     {isActive && (
                       <motion.span layoutId="nav-active" className="absolute inset-0 rounded-full border border-gold/50 bg-gold/10" transition={{ type: 'spring', stiffness: 380, damping: 32 }} />
                     )}
-                    <span className={`relative ${isActive ? 'text-gold-light' : 'text-ivory/75 hover:text-ivory'}`}>{item.label}</span>
+                    <span className={`relative ${isActive ? 'text-gold-light' : 'text-ivory/85 hover:text-ivory'}`}>{item.label}</span>
                   </>
                 )}
               </NavLink>
