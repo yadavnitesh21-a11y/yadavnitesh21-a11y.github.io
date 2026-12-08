@@ -79,7 +79,7 @@ function TiltCard({ children }) {
 export default function Books() {
   return (
     <PageTransition className="page-wrap">
-      <Seo path="/books" title="Books" description="The Last Experiment, a Professor Arjun Mishra mystery, and AI Drafts, the Teacher Decides. Both on Kindle." />
+      <Seo path="/books" title="Books" description="The Last Experiment, a Professor Arjun Mishra mystery, AI Drafts, the Teacher Decides, and From Data to DOI." />
       <SectionHeading eyebrow="Books" title="Stories and guides" lead="A campus mystery and a practical book on using AI in teaching." />
 
       <div className="grid gap-12 md:grid-cols-2">
@@ -94,7 +94,7 @@ export default function Books() {
               <p className="mt-3 text-sm text-ivory/85">{b.authors}</p>
               <p className="mt-1 text-sm text-ivory/75">{b.format}, {b.date}</p>
               <div className="mt-6 flex justify-center">
-                <MagneticButton href={b.href} aria-label={`Buy ${b.title} on Amazon`}>View on Amazon</MagneticButton>
+                <MagneticButton href={b.href} aria-label={`Buy ${b.title} on ${b.store || 'Amazon'}`}>View on {b.store || 'Amazon'}</MagneticButton>
               </div>
             </div>
           </Reveal>

@@ -49,7 +49,7 @@ export const nav = [
 export const counters = [
   { value: 11, suffix: '+', label: 'Years teaching', caption: 'Teaching physics since July 2015' },
   { value: 4, suffix: '', label: 'Publications', caption: '2 journal papers and 2 book chapters' },
-  { value: 2, suffix: '', label: 'Books', caption: 'Published on Kindle in 2026' },
+  { value: 3, suffix: '', label: 'Books', caption: 'Published in 2026' },
   { value: 13, suffix: '+', label: 'Certifications and FDPs', caption: 'NPTEL courses, FDPs, conferences and seminars' },
 ]
 
@@ -57,7 +57,7 @@ export const teasers = [
   { to: '/about', title: 'About', text: 'Teaching philosophy, languages, hobbies and skills.', cta: 'Read about me' },
   { to: '/experience', title: 'Experience', text: '11+ years of teaching at MIT ADT University and MANET.', cta: 'See experience' },
   { to: '/research', title: 'Research', text: 'Journal papers, book chapters and conference work.', cta: 'View research' },
-  { to: '/books', title: 'Books', text: 'A mystery novel and a practical guide to AI for teachers.', cta: 'See the books' },
+  { to: '/books', title: 'Books', text: 'A mystery novel, a practical guide to AI for teachers and a research publishing guide.', cta: 'See the books' },
   { to: '/recognition', title: 'Recognition', text: 'Copyrights, a design application, memberships and roles.', cta: 'View recognition' },
   { to: '/learning', title: 'Learning', text: 'NPTEL courses, FDPs, conferences and seminars.', cta: 'See courses and FDPs' },
   { to: '/creator', title: 'Creator', text: 'PhysicsPath and Struggle Toons on YouTube.', cta: 'Watch the channels' },
@@ -157,6 +157,17 @@ export const research = [
 
 export const books = [
   {
+    title: 'From Data to DOI',
+    subtitle: 'How to write, submit and publish research papers, with AI prompts for every stage',
+    format: 'Ebook (PDF)',
+    date: 'Dec 2026',
+    authors: 'With Nilesh Chaudhari',
+    coverAuthors: 'Yadav, Chaudhari',
+    href: 'https://topmate.io/niteshkumaryadav/2446812',
+    store: 'Topmate',
+    theme: 'ai',
+  },
+  {
     title: 'The Last Experiment',
     subtitle: 'A Professor Arjun Mishra Mystery, Book 1',
     format: 'Kindle',
@@ -216,10 +227,10 @@ export const recognition = [
   },
   {
     kind: 'Role',
-    title: 'Co-Convener, two-week ISTE-approved FDP',
+    title: 'Coordinator, two-week ISTE-sanctioned FDP (SF-STTP)',
     detail:
-      '"A Transformative Paradigm for Interdisciplinary Applications: Integrating Material Science, Mathematical Modeling and Professional Skills", Dept. of Applied Sciences and Humanities, MIT-ADT University, 11 to 23 Dec 2026.',
-    status: 'Co-Convener',
+      '"A Transformative Paradigm for Interdisciplinary Applications", MIT ADT University, 11 to 23 Dec 2026. Sanctioned by ISTE on 7 Dec 2026.',
+    status: 'Coordinator',
     tone: 'gold',
   },
 ]
