@@ -233,6 +233,13 @@ export const recognition = [
     status: 'Coordinator',
     tone: 'gold',
   },
+  {
+    kind: 'Role',
+    title: 'Peer reviewer, Engineering Research Express (IOP Publishing)',
+    detail: 'Review completed Dec 2026 and recorded on Web of Science.',
+    status: 'Reviewer',
+    tone: 'gold',
+  },
 ]
 
 // category: nptel | fdp | conf  (conf = Conference and Seminar)
