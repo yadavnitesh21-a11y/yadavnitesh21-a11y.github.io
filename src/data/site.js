@@ -235,8 +235,10 @@ export const recognition = [
   },
   {
     kind: 'Role',
-    title: 'Peer reviewer, Engineering Research Express (IOP Publishing)',
-    detail: 'Review completed Dec 2026 and recorded on Web of Science.',
+    title: 'Peer reviewer, IOP Publishing journals',
+    detail:
+      '2 manuscripts reviewed: Measurement Science and Technology (Nov 2026) and Engineering Research Express (Dec 2026). Verified on Web of Science, ResearcherID RNC-5232-2026.',
+    link: 'https://www.webofscience.com/wos/author/record/RNC-5232-2026',
     status: 'Reviewer',
     tone: 'gold',
   },

@@ -28,6 +28,9 @@ export default function Recognition() {
             </div>
             <h2 className="mt-4 text-2xl font-semibold leading-snug text-ivory">{r.title}</h2>
             <p className="mt-3 leading-relaxed text-ivory/85">{r.detail}</p>
+            {r.link && (
+              <a href={r.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-sm font-semibold text-gold underline underline-offset-4">View Web of Science profile</a>
+            )}
           </Reveal>
         ))}
       </ul>
